@@ -29,10 +29,12 @@ Coursework: Data Structures & Algorithms · Java · Software Engineering · Comp
 
 ## Featured
 
-<a href="https://github.com/hasan2733/SafeTrail"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=hasan2733&repo=SafeTrail&theme=github_dark&hide_border=true" alt="SafeTrail"></a>
-<a href="https://github.com/hasan2733/artificial-intelligence"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=hasan2733&repo=artificial-intelligence&theme=github_dark&hide_border=true" alt="artificial-intelligence"></a>
-<a href="https://github.com/hasan2733/panic-support-website"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=hasan2733&repo=panic-support-website&theme=github_dark&hide_border=true" alt="AnotherPanicAttack"></a>
-<a href="https://github.com/hasan2733/FindIt"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=hasan2733&repo=FindIt&theme=github_dark&hide_border=true" alt="FindIt"></a>
+| Project | What it is |
+|---|---|
+| [SafeTrail](https://github.com/hasan2733/SafeTrail) | ESP32 safety wearable — GPS, fall detection, geofencing, SMS alerts |
+| [artificial-intelligence](https://github.com/hasan2733/artificial-intelligence) | ML notebooks, beginner to advanced — PCA, trees, CNNs, transformers |
+| [AnotherPanicAttack](https://github.com/hasan2733/panic-support-website) — [live](https://anotherpanicattack.web.app/) | Panic-management web app — breathing tools, journal, episode tracking |
+| [FindIt](https://github.com/hasan2733/FindIt) — [live](https://findit-lost-n-found.vercel.app/) | Campus lost-and-found platform |
 
 ## More Work
 
@@ -60,23 +62,6 @@ Coursework: Data Structures & Algorithms · Java · Software Engineering · Comp
 - **Data Science Math Skills** — Duke University, Coursera, 2025
 - **Fundamentals of Machine Learning for Software Engineers** — Educative, 2026
 - **Google Cloud Fundamentals** — Google, 2024
-
-## Stats
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hasan2733&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub stats">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hasan2733&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most used languages">
-
-</div>
-
-## Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hasan2733&theme=github-dark&hide_border=true&area=true" alt="GitHub activity graph">
-
-</div>
 
 <div align="center">
 
