@@ -5,7 +5,8 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Aspiring+AI%2FML+Engineer;Deep+Learning+%C2%B7+Privacy-Preserving+Learning;BSc+CSE+%C2%B7+Southeast+University)](https://git.io/typing-svg)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-abidhasan27.me-111111?style=flat&logo=googlechrome&logoColor=white)](https://abidhasan27.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abid_Hasan-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abid-hasan-592083282)
+[![Blog](https://img.shields.io/badge/Blog-LearnWithAbid-0F766E?style=flat&logo=rss&logoColor=white)](https://learnwithabid.tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abid_Hasan-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abidhasan720)
 [![Email](https://img.shields.io/badge/Email-abid.hasan.tng@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:abid.hasan.tng@gmail.com)
 ![Open to AI/ML Internships](https://img.shields.io/badge/Open_to-AI%2FML_Internships-2ea44f?style=flat)
 
@@ -15,7 +16,7 @@
 
 I'm a fourth-year Computer Science & Engineering undergraduate at Southeast University, Dhaka, specializing in Artificial Intelligence and Deep Learning. My work spans neural network architectures, machine learning algorithms, and frameworks like TensorFlow and PyTorch — and my undergraduate thesis explores advanced AI/ML techniques and privacy-preserving learning. My goal is a career in AI/ML research, building intelligent systems that solve real problems.
 
-I learn by building things end to end, and I check every number before I trust it. Outside research, I compete in on-site programming contests.
+I learn by building things end to end, and I check every number before I trust it. I write about ML and privacy-preserving learning at [LearnWithAbid](https://learnwithabid.tech). Outside research, I compete in on-site programming contests.
 
 ## Research Interests
 
