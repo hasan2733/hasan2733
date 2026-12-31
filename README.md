@@ -27,7 +27,9 @@ I like software that quietly helps people. Most of what I build starts with a re
 
 ### Toolbox
 
-**Build** — Python · TypeScript · JavaScript · Java · C++ &nbsp;&nbsp;|&nbsp;&nbsp; **Web** — React · Node.js · Firebase &nbsp;&nbsp;|&nbsp;&nbsp; **ML** — PyTorch · TensorFlow &nbsp;&nbsp;|&nbsp;&nbsp; **Data & tools** — MySQL · Docker · Git
+**Build** — Python · TypeScript · JavaScript · Java · C++ &nbsp;&nbsp;|&nbsp;&nbsp; **Web** — React · Node.js · Firebase
+
+**ML** — PyTorch · TensorFlow &nbsp;&nbsp;|&nbsp;&nbsp; **Data & tools** — MySQL · Docker · Git
 
 <div align="center">
 
