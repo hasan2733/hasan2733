@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="84" viewBox="0 0 600 84" role="img" aria-label="Another Panic Attack">
+<rect x="7" y="7" width="593" height="77" fill="#111111"/>
+<rect x="0" y="0" width="593" height="77" fill="#7EE8C7" stroke="#111111" stroke-width="4"/>
+<g font-family="Helvetica, Arial, sans-serif" fill="#111111">
+<text x="32" y="50" font-size="27" font-weight="900">Another Panic Attack</text>
+<circle cx="492" cy="42" r="7" fill="#111111"/><text x="508" y="48" font-size="15" font-weight="800" letter-spacing="1.5">LIVE</text>
+</g></svg>
