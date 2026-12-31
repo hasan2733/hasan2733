@@ -18,10 +18,10 @@ Most of what I build starts with a real moment — a panic attack at 2 a.m., a l
 
 <div align="center">
 
-<a href="https://github.com/hasan2733/panic-support-website"><img src="assets/panic.svg" alt="Another Panic Attack — calm space for hard moments" width="100%"></a>
-<a href="https://github.com/hasan2733/SafeTrail"><img src="assets/safetrail.svg" alt="SafeTrail — ESP32 safety wearable" width="100%"></a>
-<a href="https://github.com/hasan2733/FindIt"><img src="assets/findit.svg" alt="FindIt — campus lost and found" width="100%"></a>
-<a href="https://github.com/hasan2733/artificial-intelligence"><img src="assets/ai.svg" alt="Artificial Intelligence — ML from first principles" width="100%"></a>
+<a href="https://github.com/hasan2733/panic-support-website"><img src="assets/panic.svg" alt="Another Panic Attack" width="49%"></a>
+<a href="https://github.com/hasan2733/SafeTrail"><img src="assets/safetrail.svg" alt="SafeTrail" width="49%"></a>
+<a href="https://github.com/hasan2733/FindIt"><img src="assets/findit.svg" alt="FindIt" width="49%"></a>
+<a href="https://github.com/hasan2733/artificial-intelligence"><img src="assets/ai.svg" alt="Artificial Intelligence" width="49%"></a>
 
 </div>
 

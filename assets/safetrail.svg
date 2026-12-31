@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-label="SafeTrail">
-<rect x="8" y="8" width="1192" height="88" fill="#111111"/>
-<rect x="0" y="0" width="1192" height="88" fill="#FFD02E" stroke="#111111" stroke-width="4"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="84" viewBox="0 0 600 84" role="img" aria-label="SafeTrail">
+<rect x="7" y="7" width="593" height="77" fill="#111111"/>
+<rect x="0" y="0" width="593" height="77" fill="#FFD02E" stroke="#111111" stroke-width="4"/>
 <g font-family="Helvetica, Arial, sans-serif" fill="#111111">
-<text x="40" y="56" font-size="30" font-weight="900">SafeTrail <tspan font-size="20" font-weight="600">— ESP32 safety wearable</tspan></text>
+<text x="32" y="50" font-size="27" font-weight="900">SafeTrail</text>
 
-<text x="1150" y="58" text-anchor="end" font-size="28" font-weight="900">&#8599;</text>
+<text x="562" y="52" text-anchor="end" font-size="26" font-weight="900">&#8599;</text>
 </g></svg>
