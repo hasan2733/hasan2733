@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Abid Hasan — I build calm software" width="100%">
+<img src="assets/hero.svg?v=blue2" alt="Abid Hasan — I build calm software" width="100%">
 
 **[Portfolio](https://abidhasan27.me)** &nbsp;·&nbsp; **[Blog](https://learnwithabid.tech)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/abidhasan720)** &nbsp;·&nbsp; **[Email](mailto:abid.hasan.tng@gmail.com)**
 
@@ -18,16 +18,16 @@ Most of what I build starts with a real moment — a panic attack at 2 a.m., a l
 
 <div align="center">
 
-<a href="https://github.com/hasan2733/panic-support-website"><img src="assets/panic.svg" alt="Another Panic Attack" width="49%"></a>
-<a href="https://github.com/hasan2733/SafeTrail"><img src="assets/safetrail.svg" alt="SafeTrail" width="49%"></a>
-<a href="https://github.com/hasan2733/FindIt"><img src="assets/findit.svg" alt="FindIt" width="49%"></a>
-<a href="https://github.com/hasan2733/artificial-intelligence"><img src="assets/ai.svg" alt="Artificial Intelligence" width="49%"></a>
+<a href="https://github.com/hasan2733/panic-support-website"><img src="assets/panic.svg?v=blue2" alt="Another Panic Attack" width="49%"></a>
+<a href="https://github.com/hasan2733/SafeTrail"><img src="assets/safetrail.svg?v=blue2" alt="SafeTrail" width="49%"></a>
+<a href="https://github.com/hasan2733/FindIt"><img src="assets/findit.svg?v=blue2" alt="FindIt" width="49%"></a>
+<a href="https://github.com/hasan2733/artificial-intelligence"><img src="assets/ai.svg?v=blue2" alt="Artificial Intelligence" width="49%"></a>
 
 </div>
 
 ### Toolbox
 
-<img src="assets/toolbox.svg" alt="Python, TypeScript, React, PyTorch, Firebase, Java, C++, Docker" width="100%">
+<img src="assets/toolbox.svg?v=blue2" alt="Python, TypeScript, React, PyTorch, Firebase, Java, C++, Docker" width="100%">
 
 <div align="center">
 
