@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Abid Hasan — I build calm, useful software">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="0.55" stop-color="#0D1626"/>
+      <stop offset="1" stop-color="#10201F"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#FFFFFF" opacity="0.07"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="440" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="440" rx="28" fill="url(#dots)"/>
+  <circle cx="985" cy="205" r="230" fill="url(#glow)"/>
+
+  <!-- breathing rings -->
+  <g fill="none" stroke-linecap="round">
+    <circle cx="985" cy="205" r="168" stroke="#2DD4BF" stroke-opacity="0.14" stroke-width="1.5"/>
+    <circle cx="985" cy="205" r="128" stroke="#2DD4BF" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="3 9"/>
+    <circle cx="985" cy="205" r="88" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1.5"/>
+    <circle cx="985" cy="205" r="50" stroke="url(#accent)" stroke-width="2.5"/>
+  </g>
+  <circle cx="985" cy="205" r="13" fill="#2DD4BF"/>
+  <circle cx="985" cy="37" r="5" fill="#FBBF24"/>
+  <circle cx="1113" cy="205" r="5" fill="#818CF8"/>
+  <circle cx="897" cy="205" r="4" fill="#2DD4BF"/>
+  <circle cx="1064" cy="284" r="4" fill="#F472B6"/>
+
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="72" y="96" font-size="17" font-weight="600" letter-spacing="3.5" fill="#2DD4BF">HELLO, I'M</text>
+    <text x="68" y="168" font-size="76" font-weight="800" letter-spacing="-1.5" fill="#F8FAFC">Abid Hasan</text>
+    <text x="72" y="222" font-size="30" font-weight="600" fill="#E2E8F0">I build calm, useful software.</text>
+    <text x="72" y="262" font-size="20" fill="#94A3B8">AI / ML, the web, and open source — from Dhaka, Bangladesh.</text>
+
+    <g font-size="16" font-weight="600">
+      <rect x="72" y="302" width="196" height="42" rx="21" fill="#2DD4BF" fill-opacity="0.12" stroke="#2DD4BF" stroke-opacity="0.45"/>
+      <text x="170" y="329" text-anchor="middle" fill="#5EEAD4">Panic support</text>
+      <rect x="284" y="302" width="168" height="42" rx="21" fill="#818CF8" fill-opacity="0.12" stroke="#818CF8" stroke-opacity="0.45"/>
+      <text x="368" y="329" text-anchor="middle" fill="#A5B4FC">Open source</text>
+      <rect x="468" y="302" width="196" height="42" rx="21" fill="#FBBF24" fill-opacity="0.10" stroke="#FBBF24" stroke-opacity="0.40"/>
+      <text x="566" y="329" text-anchor="middle" fill="#FCD34D">Machine learning</text>
+    </g>
+
+    <text x="72" y="398" font-size="16" fill="#64748B">CSE undergraduate · Southeast University</text>
+    <text x="1128" y="398" text-anchor="end" font-size="16" font-weight="600" fill="#64748B">@hasan2733</text>
+  </g>
+</svg>
