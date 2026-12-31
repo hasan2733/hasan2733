@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84" role="img" aria-label="Toolbox: Python, TypeScript, React, PyTorch, Firebase, Docker">
+<style>.scroll{animation:scroll 26s linear infinite}@keyframes scroll{to{transform:translateX(-1200px)}}</style>
+<rect width="1200" height="84" fill="#14201C"/>
+<g class="scroll" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="2" fill="#F6F3EC">
+<text x="12" y="54" textLength="1176" lengthAdjust="spacingAndGlyphs">PYTHON ✳ TYPESCRIPT ✳ REACT ✳ PYTORCH ✳ FIREBASE ✳ JAVA ✳ C++ ✳ NODE.JS ✳ MYSQL ✳ DOCKER ✳</text>
+<text x="1212" y="54" textLength="1176" lengthAdjust="spacingAndGlyphs">PYTHON ✳ TYPESCRIPT ✳ REACT ✳ PYTORCH ✳ FIREBASE ✳ JAVA ✳ C++ ✳ NODE.JS ✳ MYSQL ✳ DOCKER ✳</text>
+</g></svg>

@@ -1,15 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="Lost on campus? Find it here.">
-  <rect width="600" height="300" rx="24" fill="#211A0E"/>
-  <circle cx="540" cy="268" r="120" fill="#FCD34D" opacity="0.07"/>
-  <circle cx="540" cy="268" r="78" fill="none" stroke="#FCD34D" stroke-opacity="0.18" stroke-width="1.5"/>
-  <circle cx="540" cy="268" r="42" fill="none" stroke="#FCD34D" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="3 7"/>
-  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text x="44" y="64" font-size="15" font-weight="700" letter-spacing="2.5" fill="#FCD34D">FINDIT</text>
-    <rect x="462" y="42" width="84" height="34" rx="17" fill="#FCD34D" fill-opacity="0.14" stroke="#FCD34D" stroke-opacity="0.5"/><circle cx="484" cy="59" r="4" fill="#FCD34D"/><text x="516" y="65" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="1.5" fill="#FCD34D">LIVE</text>
-    <text x="44" y="118" font-size="29" font-weight="750" fill="#F8FAFC">Lost on campus? Find it here.</text>
-    <text x="44" y="160" font-size="18" fill="#CBD5E1">Report, search and claim lost items —</text>
-    <text x="44" y="188" font-size="18" fill="#CBD5E1">built for university life.</text>
-    <text x="44" y="252" font-size="15" font-weight="600" fill="#94A3B8">JavaScript · Web app</text>
-    <text x="552" y="256" text-anchor="end" font-size="22" fill="#FCD34D">&#8599;</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="FindIt — lost it? Find it.">
+<rect width="600" height="300" fill="#F6F3EC"/>
+<rect x="2" y="2" width="596" height="296" fill="none" stroke="#14201C" stroke-width="2"/>
+<rect x="2" y="2" width="596" height="12" fill="#C98F1B"/>
+<text x="564" y="274" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="110" font-weight="900" fill="#C98F1B" fill-opacity="0.14">03</text>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="44" y="58" font-size="14" font-weight="800" letter-spacing="2.5" fill="#C98F1B">03 — CAMPUS</text>
+<text x="556" y="58" text-anchor="end" font-size="14" font-weight="800" letter-spacing="2" fill="#E4572E">● LIVE</text>
+<text x="42" y="112" font-size="34" font-weight="900" letter-spacing="-0.5" fill="#14201C">FindIt — lost it? Find it.</text>
+<text x="44" y="158" font-size="18" fill="#5B6B63">Report, search and claim lost items on campus —</text><text x="44" y="186" font-size="18" fill="#5B6B63">built for everyday university life.</text>
+<text x="44" y="260" font-family="'Courier New', monospace" font-size="15" font-weight="700" fill="#14201C">JAVASCRIPT · WEB APP</text>
+<text x="556" y="112" text-anchor="end" font-size="26" font-weight="900" fill="#C98F1B">&#8599;</text>
+</g></svg>
