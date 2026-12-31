@@ -1,13 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Another Panic Attack — a calm space for hard moments">
-<rect width="1200" height="300" fill="#F6F3EC"/>
-<rect x="2" y="2" width="1196" height="296" fill="none" stroke="#14201C" stroke-width="2"/>
-<rect x="2" y="2" width="1196" height="12" fill="#0E7C6B"/>
-<text x="1164" y="274" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="110" font-weight="900" fill="#0E7C6B" fill-opacity="0.14">01</text>
-<g font-family="Helvetica, Arial, sans-serif">
-<text x="44" y="58" font-size="14" font-weight="800" letter-spacing="2.5" fill="#0E7C6B">01 — FLAGSHIP · OPEN SOURCE</text>
-<text x="1156" y="58" text-anchor="end" font-size="14" font-weight="800" letter-spacing="2" fill="#E4572E">● LIVE</text>
-<text x="42" y="112" font-size="34" font-weight="900" letter-spacing="-0.5" fill="#14201C">Another Panic Attack — a calm space for hard moments</text>
-<text x="44" y="158" font-size="18" fill="#5B6B63">Breathing tools, journal, community and learning resources,</text><text x="44" y="186" font-size="18" fill="#5B6B63">in English and Bangla. Free for anyone who needs it.</text>
-<text x="44" y="260" font-family="'Courier New', monospace" font-size="15" font-weight="700" fill="#14201C">REACT · TYPESCRIPT · FIREBASE</text>
-<text x="1156" y="112" text-anchor="end" font-size="26" font-weight="900" fill="#0E7C6B">&#8599;</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-label="Another Panic Attack">
+<rect x="8" y="8" width="1192" height="88" fill="#111111"/>
+<rect x="0" y="0" width="1192" height="88" fill="#7EE8C7" stroke="#111111" stroke-width="4"/>
+<g font-family="Helvetica, Arial, sans-serif" fill="#111111">
+<text x="40" y="56" font-size="30" font-weight="900">Another Panic Attack <tspan font-size="20" font-weight="600">— calm space for hard moments</tspan></text>
+<rect x="1010" y="26" width="104" height="38" fill="#111111"/><text x="1062" y="51" text-anchor="middle" font-size="15" font-weight="800" letter-spacing="2" fill="#FFD02E">● LIVE</text>
+<text x="1150" y="58" text-anchor="end" font-size="28" font-weight="900">&#8599;</text>
 </g></svg>

@@ -1,28 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Abid Hasan — I build calm software for hard moments">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="Abid Hasan — AI/ML engineer, I build calm software">
 <style>
-.breath{transform-origin:972px 218px;animation:breath 8s ease-in-out infinite}
-.breath2{transform-origin:972px 218px;animation:breath 8s ease-in-out infinite reverse}
-@keyframes breath{0%,100%{transform:scale(.82)}50%{transform:scale(1.08)}}
-.wave{stroke-dasharray:6 10;animation:dash 3.2s linear infinite}
-@keyframes dash{to{stroke-dashoffset:-160}}
+@keyframes slideIn{from{transform:translateX(-34px);opacity:0}to{transform:translateX(0);opacity:1}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.name{animation:slideIn .8s ease both}
+.chip{animation:bob 2.6s ease-in-out infinite}
+.star{transform-origin:center;transform-box:fill-box;animation:spin 6s linear infinite}
 </style>
-<rect width="1200" height="520" fill="#F6F3EC"/>
-<rect x="18" y="18" width="1164" height="484" fill="none" stroke="#14201C" stroke-width="2"/>
+<rect x="14" y="14" width="1172" height="452" fill="#111111"/>
+<rect x="0" y="0" width="1172" height="452" fill="#3B82F6" stroke="#111111" stroke-width="5"/>
 <g font-family="Helvetica, Arial, sans-serif">
-<text x="56" y="66" font-size="15" font-weight="700" letter-spacing="3" fill="#14201C">GITHUB PROFILE — Nº 2733</text>
-<text x="1144" y="66" text-anchor="end" font-size="15" font-weight="700" letter-spacing="3" fill="#5B6B63">DHAKA, BD · 23.81°N 90.41°E</text>
-<line x1="56" y1="88" x2="1144" y2="88" stroke="#14201C" stroke-width="2"/>
-<text x="50" y="238" font-size="158" font-weight="900" letter-spacing="-4" fill="#14201C">ABID</text>
-<text x="196" y="372" font-size="158" font-weight="900" letter-spacing="-4" fill="none" stroke="#14201C" stroke-width="2.5">HASAN</text>
-<circle cx="752" cy="330" r="17" fill="#E4572E"/>
-<g class="breath"><circle cx="972" cy="218" r="104" fill="none" stroke="#0E7C6B" stroke-width="2"/></g>
-<g class="breath2"><circle cx="972" cy="218" r="72" fill="#0E7C6B" fill-opacity="0.12" stroke="#0E7C6B" stroke-width="1.5" stroke-dasharray="3 8"/></g>
-<circle cx="972" cy="218" r="26" fill="#0E7C6B"/>
-<text x="972" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">4–4</text>
-<text x="972" y="356" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="2.5" fill="#5B6B63">BREATHE IN · BREATHE OUT</text>
-<path class="wave" d="M820 392 q24 -26 48 0 t48 0 t48 0 t48 0 t48 0 t48 0" fill="none" stroke="#E4572E" stroke-width="2.5" stroke-linecap="round"/>
-<text x="56" y="440" font-size="31" font-weight="700" fill="#14201C">I build <tspan font-family="Georgia, serif" font-style="italic" font-weight="400" fill="#0E7C6B">calm</tspan> software for hard moments.</text>
-<text x="56" y="474" font-size="17" fill="#5B6B63">AI / ML · the web · open source — CSE, Southeast University</text>
+<rect x="56" y="52" width="252" height="40" fill="#111111"/>
+<text x="182" y="79" text-anchor="middle" font-size="17" font-weight="800" letter-spacing="3" fill="#FFD02E">AI/ML ENGINEER</text>
+<text class="star" x="345" y="86" font-size="34" fill="#FFD02E">★</text>
+<rect x="856" y="52" width="260" height="40" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+<text x="986" y="79" text-anchor="middle" font-size="16" font-weight="800" letter-spacing="1.5" fill="#111111">DHAKA, BANGLADESH</text>
+<text class="name" x="52" y="218" font-size="132" font-weight="900" letter-spacing="-3" fill="#FFFFFF">ABID HASAN</text>
+<text x="56" y="282" font-size="34" font-weight="800" fill="#FFFFFF">I build calm software.</text>
+<text x="56" y="326" font-size="22" font-weight="600" fill="#DBEAFE">Loud profile. Quiet products. Real problems, shipped.</text>
+<g font-size="17" font-weight="800" fill="#111111">
+<g class="chip"><rect x="59" y="365" width="196" height="46" fill="#111111"/><rect x="56" y="359" width="196" height="46" fill="#FFD02E" stroke="#111111" stroke-width="3"/><text x="154" y="389" text-anchor="middle">PANIC SUPPORT</text></g>
+<g class="chip" style="animation-delay:.35s"><rect x="275" y="365" width="176" height="46" fill="#111111"/><rect x="272" y="359" width="176" height="46" fill="#7EE8C7" stroke="#111111" stroke-width="3"/><text x="360" y="389" text-anchor="middle">OPEN SOURCE</text></g>
+<g class="chip" style="animation-delay:.7s"><rect x="471" y="365" width="210" height="46" fill="#111111"/><rect x="468" y="359" width="210" height="46" fill="#FFB3D9" stroke="#111111" stroke-width="3"/><text x="573" y="389" text-anchor="middle">MACHINE LEARNING</text></g>
 </g>
-<rect x="18" y="502" width="1164" height="0" fill="none"/>
-</svg>
+<text x="1116" y="389" text-anchor="end" font-size="18" font-weight="800" fill="#FFFFFF">@hasan2733</text>
+</g></svg>
